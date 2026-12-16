@@ -1,0 +1,7 @@
+PROJECT_BRIEF.md
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+.vscode/
+.idea/
